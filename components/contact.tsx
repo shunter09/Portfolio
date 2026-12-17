@@ -33,20 +33,31 @@ export default function Contact() {
                 Reach Out
             </a>
             <a
-                href="/Sumirah%20Hunter.pdf" target="_blank"
+                href="/Sumirah%20Hunter-1.png" target="_blank"
                 className="inline-flex items-center gap-2 rounded-2xl bg-[#fb7185] px-8 py-3 font-semibold text-[#0f172a] transition-colors duration-300 hover:bg-[#fda4af] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#faf5eb]"
             >
                 <ResumeIcon/>
                 View Resume
             </a>
+            <a href="/Experiential_Learning.pdf"  target="blank"
+               className="inline-flex items-center gap-2 rounded-2xl bg-[#fb7185] px-8 py-3 font-semibold text-[#0f172a] transition-colors duration-300 hover:bg-[#fda4af] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#faf5eb]">
+                <ResumeIcon/>
+                Experiential Learning
+            </a>
             <a
-                href="/Sumirah_Aptitude_Results.pdf" target="_blank"
+                href="/Sumirah_Aptitude_Results-1.pdf" target="_blank"
                 className="inline-flex items-center gap-2 rounded-2xl bg-[#fb7185] px-8 py-3 font-semibold text-[#0f172a] transition-colors duration-300 hover:bg-[#fda4af] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#faf5eb]"
             >
                 <ResumeIcon/>
-                 Aptitude Results
+                Aptitude Results
             </a>
-
+            <a
+                href="https://www.16personalities.com/intp-personality" target="_blank"
+                className="inline-flex items-center gap-2 rounded-2xl bg-[#fb7185] px-8 py-3 font-semibold text-[#0f172a] transition-colors duration-300 hover:bg-[#fda4af] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#faf5eb]"
+            >
+                <ResumeIcon/>
+                My Myers-Briggs
+            </a>
             <h1>Phone: 423-503-7872</h1>
             <ul className="flex flex-wrap items-center justify-center gap-3">
                 <li>
