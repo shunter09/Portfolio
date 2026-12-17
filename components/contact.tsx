@@ -33,7 +33,7 @@ export default function Contact() {
                 Reach Out
             </a>
             <a
-                href="/Sumirah%20Hunter-1.png" target="_blank"
+                href="/Sumirah_Hunter-1.pdf" target="_blank"
                 className="inline-flex items-center gap-2 rounded-2xl bg-[#fb7185] px-8 py-3 font-semibold text-[#0f172a] transition-colors duration-300 hover:bg-[#fda4af] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#faf5eb]"
             >
                 <ResumeIcon/>
